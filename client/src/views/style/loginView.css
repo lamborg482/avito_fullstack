@@ -1,0 +1,73 @@
+@import url('main-font.css');
+
+.error-message {
+  color: red;
+  margin-top: 10px;
+}
+
+.whod_label {
+    font-family: Montserrat-med;
+    font-size: 2rem;
+}
+
+.about {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.log-form__all-form {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.form-group {
+  margin-bottom: 1rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+    font-family: Montserrat-med;
+    font-size: 14px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 0.6rem;
+    border-radius: 30px;
+    box-sizing: border-box;
+    background-color: white;
+    font-family: Montserrat-med;
+    font-size: 18px;
+}
+
+.button_wgod {
+    padding: 0.75rem 1.5rem;
+    cursor: pointer;
+    font-size: 1.4rem;
+    font-family: Montserrat-med;
+}
+
+.button_wgod {
+    font-size: 20px;
+    font-family: Montserrat-med;
+    transition: all 0.3s ease;
+    padding-right: 12%;
+}
+
+.button_wgod:hover {
+  color: rgb(70, 70, 70);
+  transform: translateY(-10%) scale(1.05);
+}
+
+
+.author-cart {
+    padding: 1.3rem;
+    border: 1px solid #ddd;
+    border-radius: 40px;
+    overflow: hidden;
+    cursor: pointer;
+}

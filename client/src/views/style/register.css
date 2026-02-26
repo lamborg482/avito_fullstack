@@ -1,0 +1,26 @@
+
+.reg-form__all-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 1vw;
+}
+
+.reg-form__all-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.reg-form__all-group__all-all {
+    display: flex;
+}
+
+.all-input {
+
+}

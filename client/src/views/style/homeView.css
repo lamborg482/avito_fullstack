@@ -1,0 +1,19 @@
+#app {
+    display: flex;
+    justify-content: center;
+}
+
+.app-nav {
+        display: flex;
+    justify-content: space-between;
+    font-size: 1.5vw;
+    width: 20vw;
+}
+
+.main-app {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+    width: 75vw;
+}

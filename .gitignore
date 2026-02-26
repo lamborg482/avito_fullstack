@@ -1,0 +1,20 @@
+# Зависимости
+**/node_modules/
+**/vendor/
+
+# Сборка
+**/dist/
+**/build/
+**/*.log
+
+# Окружение
+**/.env
+**/.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store

@@ -1,0 +1,105 @@
+@import url('main-font.css');
+
+.error-text {
+  color: red;
+  font-size: 12px;
+  margin-top: 4px;
+  display: block;
+}
+
+.success-message {
+  color: green;
+  margin-top: 10px;
+  padding: 10px;
+  background-color: #f0fff0;
+  border: 1px solid green;
+  border-radius: 4px;
+}
+
+.error-message {
+  color: red;
+  margin-top: 10px;
+  padding: 10px;
+  background-color: #fff0f0;
+  border: 1px solid red;
+  border-radius: 4px;
+}
+
+.all-reg_template {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    width: 42%;
+    padding: 1.3rem;
+    border: 1px solid #ddd;
+    border-radius: 40px;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.title-reg {
+    font-family: Montserrat-med;
+    font-size: 18px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 0.7rem;
+    border-radius: 30px;
+    box-sizing: border-box;
+    background-color: white;
+    font-family: Montserrat-med;
+    font-size: 18px;
+    margin: 1px;
+}
+
+.reg-form__all-group__all-all {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    width: 105%;
+    margin-bottom: 9%;
+}
+
+.reg-form__all-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+.reg-form__all-item {
+    width: 100%;
+}
+
+.reg-form__all-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+.reg-log__item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.all-reg_template {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    width: 34%;
+}
+
+
+.register_butt {
+    font-size: 20px;
+    font-family: Montserrat-med;
+    transition: all 0.3s ease;
+}
+
+.register_butt:hover {
+  color: rgb(70, 70, 70);
+  transform: translateY(-10%) scale(1.05);
+}
